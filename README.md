@@ -21,7 +21,7 @@ I am a B.Tech Computer Science graduate with a strong interest in solving busine
 *   Designed a Star Schema data model to prevent revenue double-counting (fixed a 4.5% inflation issue).
 *   Discovered that late deliveries (6.8%) drive 32% of low reviews, and highlighted a critical 3% customer retention rate.
 
-**2. [Movie Recommendation System]
+**2. [Movie Recommendation System](Apna-Project-Link-Yahan-Daal)**
 *   Built a Content-Based Recommendation engine using Python and NLP (CountVectorizer).
 *   Deployed the app using Streamlit, integrating the TMDB API for real-time movie posters.
 
