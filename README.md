@@ -16,7 +16,7 @@ I am a B.Tech Computer Science graduate with a strong interest in solving busine
 
 ### 🚀 Featured Projects
 
-**1. [E-Commerce 360: Customer, Sales & Operations Analytics](https://github.com/rajput)** 
+**1. [E-Commerce 360: Customer, Sales & Operations Analytics](https://github.com/rajputaditya1238-prog/ecommerce-360-customer-sales-operations.git)** 
 *   Analyzed 100K+ e-commerce orders using SQL Server, Python, Excel, and Power BI.
 *   Designed a Star Schema data model to prevent revenue double-counting (fixed a 4.5% inflation issue).
 *   Discovered that late deliveries (6.8%) drive 32% of low reviews, and highlighted a critical 3% customer retention rate.
