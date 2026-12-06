@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Aditya Kumar
+# Hi there  I'm Aditya Kumar
 
 ### Aspiring Data Analyst | SQL • Python • Power BI • Excel
 
@@ -31,5 +31,5 @@ I am a B.Tech Computer Science graduate with a strong interest in solving busine
 *   Actively looking for Data Analyst / Business Analyst / BI Analyst opportunities.
 
 ### 📫 Connect with me:
-*   **LinkedIn:** [Apna LinkedIn Profile Link Daalo](https://linkedin.com/in/...)
+*   **LinkedIn:** [ LinkedIn Profie ](www.linkedin.com/in/aditya-kumar-14a2a2380)
 *   **Email:** [Apna Email Daalo](mailto:your-email@gmail.com)
