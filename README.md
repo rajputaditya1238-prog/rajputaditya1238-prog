@@ -32,4 +32,4 @@ I am a B.Tech Computer Science graduate with a strong interest in solving busine
 
 ### 📫 Connect with me:
 *   **LinkedIn:** [ LinkedIn Profie ](https://www.linkedin.com/in/aditya-kumar-14a2a2380/?skipRedirect=true&contentTrackingId=Z2ule1uaRpi3a87IUhz7Kg%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product)
-*   **Email:** [Apna Email Daalo](mailto:your-email@gmail.com)
+*   **Email:** [Email](mailto:rajputaditya1238@gmail.com)
